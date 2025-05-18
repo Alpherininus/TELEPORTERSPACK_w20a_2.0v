@@ -1,0 +1,1 @@
+give @a carrot_on_a_stick[minecraft:item_model="tele:point_remover",custom_name=[{"text":"Point Remover","italic":false}],lore=[[{"text":"Right Click on the wool block of the Teleporter","italic":false}]],rarity=rare,unbreakable={}] 1

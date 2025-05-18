@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:confirmation",
+  "external_title": {
+    "translate": "menu.tele.red_options"
+  },
+  "title": {
+    "translate": "menu.tele.red_options.title"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "translate": "menu.tele.red_options.message"
+    },
+    "width": 200
+    },
+    
+    "yes": {
+      "label": {
+        "translate": "menu.tele.red_options.yes"
+      },
+      "tooltip": {
+        "translate": "menu.tele.red_options.yes.tooltip"
+      },
+      "width": 200,
+      "on_click": {"action": "run_command","command": "trigger killPointB"}
+    },
+    "no": {
+      "label": {
+        "translate": "menu.tele.red_options.no"
+      },
+      "tooltip": {
+        "translate": "menu.tele.red_options.no.tooltip"
+      },
+      "width": 200
+    },
+    "can_close_with_escape": true
+}
